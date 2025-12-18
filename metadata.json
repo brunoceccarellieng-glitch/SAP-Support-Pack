@@ -1,0 +1,5 @@
+{
+  "name": "SAP S/4HANA HCM Upgrade Planner",
+  "description": "An AI-powered assistant to plan, visualize, and analyze risks for SAP S/4HANA HCM Support Package upgrades.",
+  "requestFramePermissions": []
+}
